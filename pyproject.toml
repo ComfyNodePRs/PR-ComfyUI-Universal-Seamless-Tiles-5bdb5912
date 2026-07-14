@@ -1,0 +1,16 @@
+[project]
+name = "universal-seamless-tiles"
+description = "Model-agnostic seamless / tileable image generation for ComfyUI — works on transformer/DiT models (Flux, Wan/Anima) as well as convolutional models (SD1.5, SDXL)."
+version = "1.0.0"
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/OliverCrosby/ComfyUI-Universal-Seamless-Tiles"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "Universal Seamless Tiles"
+Icon = ""
